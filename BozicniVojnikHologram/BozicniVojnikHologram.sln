@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BozicniVojnikHologram", "BozicniVojnikHologram\BozicniVojnikHologram.csproj", "{DA4CAF81-C0AA-47F8-A93D-9BAB46A4E807}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA4CAF81-C0AA-47F8-A93D-9BAB46A4E807}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA4CAF81-C0AA-47F8-A93D-9BAB46A4E807}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA4CAF81-C0AA-47F8-A93D-9BAB46A4E807}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA4CAF81-C0AA-47F8-A93D-9BAB46A4E807}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C94C339B-5E4E-414C-8B45-5687BBC1E7FF}
+	EndGlobalSection
+EndGlobal
